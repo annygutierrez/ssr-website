@@ -1,0 +1,219 @@
+{
+  "languages": {
+    "en": "English",
+    "es": "Spanish"
+  },
+  "htmlAttributes": {
+    "lang": "en"
+  },
+  "head": {
+    "title": "My Trust - Manage digitals identities of your customers",
+    "description": "MyTrust manages the digital identities of its clients in a safe, reliable and self-Sovereign way. Reduce costs, fraud risks and simplify complex processes of incorporating clients into your organization.",
+    "titleOpenGraph": "Manage digital identities | MyTrust",
+    "descriptionOpenGraph": "Manages the digital identities of its clients.",
+    "twitterDescription": "Manages the digital identities of its clients.",
+    "twitterTitle": "Manage digital identities | MyTrust"
+  },
+  "sectionRoutes": {
+    "Benefits": "benefits",
+    "BusinessCases": "business-cases",
+    "Customers": "customers",
+    "Resources": "resources",
+    "contact": "contact"
+  },
+  "menu": {
+    "Home": "Home",
+    "ContactUs": "Contact us",
+    "Benefits": "Benefits",
+    "BusinessCases": "Business cases",
+    "Customers": "Customers",
+    "Resources": "Resources"
+  },
+  "contact": {
+    "title": "Do you want to stay a step ahead of your competition and transform your organization?",
+    "subTitle": "Write us at did@everis.com or provide us with your contact details and we’ll be in touch shortly.",
+    "email": "E-mail",
+    "company": "Company",
+    "fullName": "Full name",
+    "phone": "Phone number",
+    "message": "Message",
+    "send": "Send",
+    "required": "Complete the fields!",
+    "emailSubject": "Someone wants more information from My Trust",
+    "sentMessage": "Your message has been sent successfully!",
+    "successDescription": "We will contact you soon.",
+    "acceptButton": "Accept"
+  },
+  "myTrust": {
+    "title": "MyTrust is a trusted platform that allows you to manage the digital identities of your customers in a safe, reliable and end-to-end manner.",
+    "benefits": [
+      "Saves customer acquisition costs.",
+      "Offers new products and services quickly and safely.",
+      "Delivers digital identities impossible to replicate."
+    ],
+    "contactUs": "Sign up to receive more information "
+  },
+  "Benefits": {
+    "organization": {
+      "titleSection": "For your organization",
+      "title": "Shocking benefits?",
+      "routeName": "organization",
+      "description": "Lower costs, reduce risks and simplify complex incorporation processes in your organization.",
+      "benefits": [
+        {
+          "iconName": "coins",
+          "title": "Reduce customer acquisition costs",
+          "description": "Onboard your potential clients more quickly and safely, since you trust their previously accredited information by a trusted third party."
+        },
+        {
+          "iconName": "identidad",
+          "title": "Deliver a secure identity to your customers",
+          "description": "Simply using a mobile device or your customers’ biometric information."
+        },
+        {
+          "iconName": "personas",
+          "title": "Improve customer service",
+          "description": "Offer new products or online services, providing a better experience to your customers, maintaining their privacy and security."
+        },
+        {
+          "iconName": "seguridad",
+          "title": "Guarantee your customers’ security and authenticity",
+          "description": "Our platform is based on international standards and distributed registration technologies that implement immutability and are impossible to manipulate or falsify."
+        }
+      ]
+    },
+    "customers": {
+      "titleSection": "For your customers",
+      "title": "Offer your customers the best benefits ",
+      "routeName": "customers",
+      "description": "Your customers can manage their digital identity and at the same time store and share their credentials.",
+      "benefits": [
+        {
+          "iconName": "safety",
+          "iconNameHover": "safetyPurple",
+          "description": "Security and trust of their data and digital assets."
+        },
+        {
+          "iconName": "cloudUpload",
+          "iconNameHover": "cloudUploadPurple",
+          "description": "Zero cumbersome physical documents."
+        },
+        {
+          "iconName": "settings",
+          "iconNameHover": "settingsPurple",
+          "description": "Management and administration of their unified information."
+        },
+        {
+          "iconName": "lock",
+          "iconNameHover": "lockPurple",
+          "description": "Ownership and privacy of their data."
+        },
+        {
+          "iconName": "handshake",
+          "iconNameHover": "handshakePurple",
+          "description": "Peace of mind to safeguard access to data and digital assets."
+        },
+        {
+          "iconName": "key",
+          "iconNameHover": "keyPurple",
+          "description": "Agility for the acquisition of products and services."
+        },
+        {
+          "iconName": "bolt",
+          "iconNameHover": "boltPurple",
+          "description": "One single identity and a single access code."
+        }
+      ]
+    },
+    "specificCases": {
+      "titleSection": "Specific cases",
+      "routeName": "cases",
+      "benefits": [
+        {
+          "iconName": "hacker",
+          "description": "Customers who have suffered phishing don't trust the security of the companies that manage their data, so they prefer self-organize your information safe solutions."
+        },
+        {
+          "iconName": "mobile",
+          "description": "Online customers save time and money by avoiding queues at commercial stores. For this reason they need a platform that allows them to quickly demonstrate and validate their identity at the time of purchase."
+        },
+        {
+          "iconName": "creditCard",
+          "description": "Applicants for a new job need to share their certified information quickly, so they prefer to have all their data on a single platform that allows them to share them easily."
+        }
+      ]
+    }
+  },
+  "businessCases": {
+    "titleSection": "Business cases",
+    "description": "Some of the main business case for our platform are as follows:",
+    "benefits": [
+      {
+        "title": "Banking and Insurance",
+        "imgName": "banking",
+        "description": "Streamline the process of getting to know your clients using verified data and leverage safe and trustworthy online service contracting, such as insurance policies or bank products."
+      },
+      {
+        "title": "Education",
+        "imgName": "education",
+        "description": "Issues professional titles and study certificates safely and in a manner that is impossible to forge and is easy to authenticate by third parties."
+      },
+      {
+        "title": "Telecommunications",
+        "imgName": "telecommunications",
+        "description": "Effectively verify the information required by your clients to quickly and safely book services online."
+      },
+      {
+        "title": "E-commerce",
+        "imgName": "electronicCommerce",
+        "description": "Ensure the authenticity of your shoppers to avoid fraud and also personalize their online experience."
+      },
+      {
+        "title": "Healthcare",
+        "imgName": "health",
+        "description": "Safeguard the medical history of your patients, confirm prescriptions and vaccinations, making them the owners of their own medical history."
+      },
+      {
+        "title": "Internet of things (IoT)",
+        "imgName": "iot",
+        "description": "Safeguard the information generated by internet-connected devices and sensors, giving them a safe and trustworthy identity."
+      },
+      {
+        "title": "Government",
+        "imgName": "government",
+        "description": "Improve your relationship with citizens, giving them a safe and trustworthy digital identity, enabling online procedures and services."
+      }
+    ]
+  },
+  "customers": {
+    "title": "Organizations that chose the safety and user-friendliness of MyTrust",
+    "contactUs": "Contact us for more information"
+  },
+  "Resources": {
+    "title": "Interested in implementing solutions with our platform?",
+    "linkResources": "Access technical information "
+  },
+  "footer": {
+    "follow": "Follow us",
+    "copyright": "© 2019 All rights reserved",
+    "iconsFollow": [
+      {
+        "iconName": "twitter",
+        "url": "https://twitter.com/MyTrustid"
+      },
+      {
+        "iconName": "linkedin",
+        "url": "https://www.linkedin.com/company/mytrust"
+      },
+      {
+        "iconName": "medium",
+        "url": "https://medium.com/@mytrust"
+      }
+    ]
+  },
+  "page404": {
+    "title": "Page not found!",
+    "subtitle": "Unfortunately, the page you are looking for is not available.",
+    "backButton": "Back"
+  }
+}

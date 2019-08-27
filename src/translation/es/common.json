@@ -1,0 +1,219 @@
+{
+  "languages": {
+    "en": "Inglés",
+    "es": "Español"
+  },
+  "htmlAttributes": {
+    "lang": "es"
+  },
+  "head": {
+    "title": "Gestiona las identidades digitales| MyTrust",
+    "description": "MyTrust gestiona las identidades digitales de tus clientes de manera segura, confiable y soberana. Reduce los costos, riesgos de fraude y simplifica los procesos complejos de incorporación de clientes en tu organización.",
+    "titleOpenGraph": "Gestiona las identidades digitales| MyTrust",
+    "descriptionOpenGraph": "Gestiona las identidades digitales de tus clientes.",
+    "twitterDescription": "Gestiona las identidades digitales de tus clientes.",
+    "twitterTitle": "Gestiona las identidades digitales| MyTrust"
+  },
+  "sectionRoutes": {
+    "Benefits": "beneficios",
+    "BusinessCases": "casos-negocio",
+    "Customers": "clientes",
+    "Resources": "recursos",
+    "contact": "contacto"
+  },
+  "menu": {
+    "Home": "Inicio",
+    "ContactUs": "Contáctanos",
+    "Benefits": "Beneficios",
+    "BusinessCases": "Casos de negocio",
+    "Customers": "Clientes",
+    "Resources": "Recursos"
+  },
+  "contact": {
+    "title": "¿Quieres estar un paso adelante de tu competencia y transformar tu organización?",
+    "subTitle": "Escríbenos al did@everis.com o bríndanos tus datos para ponernos en contacto.",
+    "email": "Correo electrónico ",
+    "company": "Empresa",
+    "fullName": "Nombre Completo",
+    "phone": "Número telefónico",
+    "message": "Mensaje",
+    "send": "Enviar",
+    "required": "¡Completa los campos!",
+    "emailSubject": "Alguien quiere mas información de My Trust",
+    "sentMessage": "¡Tu mensaje se ha enviado exitosamente!",
+    "successDescription": "Pronto nos contactaremos contigo.",
+    "acceptButton": "Aceptar"
+  },
+  "myTrust": {
+    "title": "MyTrust es una plataforma de confianza que permite gestionar las identidades digitales de tus clientes de manera segura, confiable y soberana.",
+    "benefits": [
+      "Ahorra costos en los procesos de incorporación de nuevos clientes.",
+      "Ofrece nuevos productos y servicios de manera rápida y segura.",
+      "Entrega identidades digitales imposibles de suplantar."
+    ],
+    "contactUs": "Recibe más información y mejora tu organización"
+  },
+  "Benefits": {
+    "organization": {
+      "titleSection": "Para tu organización",
+      "title": "Obtén beneficios impactantes",
+      "routeName": "organizacion",
+      "description": "Reduce los costos, riesgos y simplifica los procesos complejos de incorporación en tu organización.",
+      "benefits": [
+        {
+          "iconName": "coins",
+          "title": "Reduce costos al registrar a tus clientes",
+          "description": "Incorpora a tus potenciales clientes de manera más rápida y segura, ya que confías en su información acreditada previamente por un tercero de confianza."
+        },
+        {
+          "iconName": "identidad",
+          "title": "Entrega una identidad segura a tus clientes",
+          "description": "Usando simplemente un dispositivo móvil o la información biométrica de tus clientes."
+        },
+        {
+          "iconName": "personas",
+          "title": "Mejora la atención a tus clientes",
+          "description": "Ofrece nuevos productos o servicios en línea, brindado una mejor experiencia a tus clientes, manteniendo su privacidad y seguridad."
+        },
+        {
+          "iconName": "seguridad",
+          "title": "Garantiza la seguridad y autenticidad de tus clientes",
+          "description": "Nuestra plataforma está basada en estándares internacionales y tecnologías de registro distribuido que implementan inmutabilidad e imposibles de manipular o falsificar."
+        }
+      ]
+    },
+    "customers": {
+      "titleSection": "Para tus clientes",
+      "title": "Ofrece los mejores beneficios a tus clientes",
+      "routeName": "clientes",
+      "description": "Tus clientes podrán gestionar su identidad digital y a la vez almacenar y compartir sus credenciales.",
+      "benefits": [
+        {
+          "iconName": "safety",
+          "iconNameHover": "safetyPurple",
+          "description": "Seguridad y confianza de sus datos y activos digitales."
+        },
+        {
+          "iconName": "cloudUpload",
+          "iconNameHover": "cloudUploadPurple",
+          "description": "Cero documentos físicos engorrosos. "
+        },
+        {
+          "iconName": "settings",
+          "iconNameHover": "settingsPurple",
+          "description": "Gestión y administración de su información unificada por un mismo canal​."
+        },
+        {
+          "iconName": "lock",
+          "iconNameHover": "lockPurple",
+          "description": "Soberanía y privacidad de sus datos​."
+        },
+        {
+          "iconName": "handshake",
+          "iconNameHover": "handshakePurple",
+          "description": "Tranquilidad para salvaguardar el acceso a los datos y activos digitales​."
+        },
+        {
+          "iconName": "key",
+          "iconNameHover": "keyPurple",
+          "description": "Agilidad para la adquisición de productos y servicios​."
+        },
+        {
+          "iconName": "bolt",
+          "iconNameHover": "boltPurple",
+          "description": "Una sola identidad, una sola llave de acceso."
+        }
+      ]
+    },
+    "specificCases": {
+      "titleSection": "Casos concretos",
+      "routeName": "casos",
+      "benefits": [
+        {
+          "iconName": "hacker",
+          "description": "Los clientes que han sufrido suplantación de identidad no confían en la seguridad de las empresas que gestionan sus datos, por eso prefieren autoorganizar su información con soluciones seguras."
+        },
+        {
+          "iconName": "mobile",
+          "description": "Los clientes online, ahorran tiempo y dinero al evitar las colas en las tiendas comerciales. Por esta razón necesitan de una plataforma que les permita demostrar y validar rápidamente su identidad al momento de comprar."
+        },
+        {
+          "iconName": "creditCard",
+          "description": "Los postulantes a un nuevo empleo, necesitan compartir su información certificada de forma rápida, así que prefieren tener todos sus datos en una plataforma única que les permita compartirlos de forma sencilla."
+        }
+      ]
+    }
+  },
+  "businessCases": {
+    "titleSection": "Casos de negocio",
+    "description": "Algunos de los principales casos de negocio de nuestra plataforma son:",
+    "benefits": [
+      {
+        "title": "Banca y seguros",
+        "imgName": "banking",
+        "description": "Simplifica el proceso de conocer a tus clientes a través de datos comprobados y ofrece contrataciónes online seguras y confiables de servicios, como pólizas de seguro o productos bancarios."
+      },
+      {
+        "title": "Educación",
+        "imgName": "education",
+        "description": "Emite títulos profesionales y certificados de estudio de manera segura e imposible de falsificar y de fácil verificación de autenticidad por terceros. "
+      },
+      {
+        "title": "Telecomunicaciones",
+        "imgName": "telecommunications",
+        "description": "Verifica de manera eficaz la información requerida de tus clientes para realizar una contratación de servicios rápida y segura. "
+      },
+      {
+        "title": "Comercio electrónico",
+        "imgName": "electronicCommerce",
+        "description": "Asegura la autenticidad de tus compradores para evitar fraudes, además, personaliza su experiencia en línea. "
+      },
+      {
+        "title": "Salud",
+        "imgName": "health",
+        "description": "Resguarda el historial médico de tus pacientes, acredita sus recetas y vacunas haciendo que ellos sean dueños de su propia información médica. "
+      },
+      {
+        "title": "Internet de las cosas (IoT)",
+        "imgName": "iot",
+        "description": "Asegura la información generada por tus dispositivos y sensores conectados a internet, dándoles una identidad segura y confiable. "
+      },
+      {
+        "title": "Gobierno",
+        "imgName": "government",
+        "description": "Mejora la relación con tus ciudadanos otorgándoles una identidad digital segura y confiable, habilitándoles trámites y servicios en línea. "
+      }
+    ]
+  },
+  "customers": {
+    "title": "Organizaciones que eligieron la seguridad y facilidad de MyTrust",
+    "contactUs": "Conoce más acerca de MyTrust"
+  },
+  "Resources": {
+    "title": "¿Te interesa implementar soluciones con nuestra plataforma?",
+    "linkResources": "Accede a nuestro repositorio aquí"
+  },
+  "footer": {
+    "follow": "Redes sociales",
+    "copyright": "© 2019 Todos los derechos reservados.",
+    "iconsFollow": [
+      {
+        "iconName": "twitter",
+        "url": "https://twitter.com/MyTrustid"
+      },
+      {
+        "iconName": "linkedin",
+        "url": "https://www.linkedin.com/company/mytrust"
+      },
+      {
+        "iconName": "medium",
+        "url": "https://medium.com/@mytrust"
+      }
+    ]
+  },
+  "page404": {
+    "title": "¡Página no encontrada!",
+    "subtitle": "Lamentablemente, la página que buscas no está disponible.",
+    "backButton": "Regresar"
+  }
+}

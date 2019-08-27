@@ -1,0 +1,145 @@
+.container-business-case-desktop {
+  display: flex;
+  min-height: 89vh;
+  justify-content: center;
+  align-items: center;
+
+  @media (max-width: 575px) {
+    display: none;
+  }
+}
+
+.container-cards-business {
+  display: grid;
+  width: min-content;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+
+  @media (max-width: 992px) and (min-width: 576px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @media (max-width: 1250px) and (min-width: 992px) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.title-section-desktop {
+  font-family: Lato;
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 0.75;
+  color: #643ee9;
+}
+
+.description-section-dektop {
+  margin-top: 1em;
+  font-family: Lato;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.29;
+  color: #8a8f94;
+}
+
+.container-card-business-case {
+  margin: 0.5em;
+  width: 259px;
+  height: 190px;
+  position: relative;
+  perspective: 1000px;
+}
+
+.container-card-business-case:hover .card-business-case {
+  -webkit-transform: rotateY(180deg);
+       -moz-transform: rotateY(180deg);
+            transform: rotateY(180deg);
+}
+
+.card-business-case {
+  width: 259px;
+  height: 190px;
+  transform-style: preserve-3d;
+  transition: all 0.5s linear;
+}
+
+.card-business-front {
+  position: absolute;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.07);
+
+  > div {
+    color: #ffffff;
+    padding: 1em;
+    display: flex;
+    border-radius: 8px;
+    align-items: flex-end;
+    font-family: Lato;
+    font-size: 18px;
+    font-weight: 900;
+    line-height: 1;
+    background-size: cover !important;
+    width: 259px;
+    height: 190px;
+  }
+}
+
+.card-business-front.card-business-back {
+  height: 100%;
+  font-family: Lato;
+  font-size: 12px;
+  line-height: 1.33;
+  color: #ffffff;
+  -webkit-transform: rotateY(180deg);
+       -moz-transform: rotateY(180deg);
+            transform: rotateY(180deg);
+}
+
+.card-business-back {
+  background-color: #643ee9;
+  border-radius: 8px;
+  padding: 2em;
+  -webkit-backface-visibility: hidden;
+       -moz-backface-visibility: hidden;
+            backface-visibility: hidden;
+  > h5 {
+    font-family: Lato;
+    font-size: 18px;
+    font-weight: 900;
+    line-height: 1;
+    color: #ffffff;
+  }
+}
+
+.container-business-case-mobile{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-bottom: 3em;
+  
+  @media (min-width: 576px) {
+    display: none;
+  }
+}
+
+.carousel-business-case-mobile {
+  .slick-arrow {
+    display: none !important;
+  }
+
+  .slick-list {
+    height: 330px;
+  }
+
+  .ant-card {
+    height: 320px;
+    .ant-card-body {
+      padding: 1em;
+    }
+  }
+  .container-card-carousel {
+    margin: 0 0.5em;
+  }
+}
+
+.img-carousel-business-case {
+  height: auto;
+}
